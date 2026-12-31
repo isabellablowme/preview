@@ -1,16 +1,16 @@
-title: Isabella Blow Book homepage
-description: Bookmark this to keep an eye on my project updates!
+title: IsabellaBlow.Me
+description: Bookmark this to keep an eye on my updates!
 lang: en-US
 
 # The site's public address. Change it if you add your own domain. Used for
 # the feed, sitemap and canonical links.
-url: "https://jekyll-preview.vercel.app"
+url: "https://www.isabellablow.me"
 baseurl: ""
 
 # Scriptor theme settings
 favicon: images/favicon.png
 accent_color: '#2d72d9'
-# google_analytics: "UA-NNNNNNNN-N"   # Uncomment to turn analytics on.
+google_analytics: "G-W00T338HJN"   # Uncomment to turn analytics on.
 disqus: ""   # Your own Disqus shortname turns comments on.
 navigation:
   - text: Home
@@ -18,7 +18,7 @@ navigation:
   - text: About
     url: /about/
 footer:
-  content: "Theme by [JustGoodThemes](https://www.justgoodthemes.com)."
+  # content: "Theme by [JustGoodThemes](https://www.justgoodthemes.com)."
   has_social: false   # Add your links to _data/social.json first.
 
 plugins:
