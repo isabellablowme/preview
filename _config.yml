@@ -2,15 +2,15 @@ title: Isabella Blwo Book homepage
 description: Bookmark this to keep an eye on my project updates!
 lang: en-US
 
-# Set this to the site's public address, e.g. https://example.com. Used for
+# The site's public address. Change it if you add your own domain. Used for
 # the feed, sitemap and canonical links.
-url: ""
+url: "https://jekyll-preview.vercel.app"
 baseurl: ""
 
 # Scriptor theme settings
 favicon: images/favicon.png
 accent_color: '#2d72d9'
-google_analytics: ""
+# google_analytics: "UA-NNNNNNNN-N"   # Uncomment to turn analytics on.
 disqus: ""   # Your own Disqus shortname turns comments on.
 navigation:
   - text: Home
