@@ -42,6 +42,12 @@ exclude:
   - readme
   - LICENSE-scriptor.md
   - vercel.json
+  - package.json
+  - package-lock.json
+  - turbo.json
+  - linkinator.config.json
+  - scripts/
+  - node_modules/
   - Gemfile
   - Gemfile.lock
   - vendor/

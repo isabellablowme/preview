@@ -3,5 +3,11 @@
   "framework": "jekyll",
   "installCommand": "bundle install",
   "buildCommand": "bundle exec jekyll build",
-  "outputDirectory": "_site"
+  "outputDirectory": "_site",
+  "ci": {
+    "bootstrapping": {
+      "installCommand": "npm ci",
+      "installEnv": {}
+    }
+  }
 }
