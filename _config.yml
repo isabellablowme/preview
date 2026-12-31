@@ -17,8 +17,6 @@ navigation:
     url: /
   - text: About
     url: /about/
-  - text: Tags
-    url: /tags/
 footer:
   content: "Theme by [JustGoodThemes](https://www.justgoodthemes.com)."
   has_social: false   # Add your links to _data/social.json first.
