@@ -4,6 +4,18 @@ layout: default
 
 <main class="main-content fadeInDown delay_075s">
 
+  {% if site.posts.size == 0 %}
+  <article class="post">
+    <header class="post-header">
+      <h2 class="post-title">{{ site.data.author.name }}</h2>
+    </header><!-- .post-header -->
+    <div class="post-content">
+      {{ site.data.author.bio | markdownify }}
+      <p class="read-more"><a href="{{ '/about/' | relative_url }}" class="read-more-link">More about the author &rarr;</a></p>
+    </div><!-- .post-content -->
+  </article><!-- .post -->
+  {% endif %}
+
   {% for post in paginator.posts %}
   <article class="post">
     <header class="post-header">
