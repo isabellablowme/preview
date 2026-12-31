@@ -1,10 +1,46 @@
-theme: jekyll-theme-minimal
 title: Isabella Blwo Book homepage
 description: Bookmark this to keep an eye on my project updates!
+lang: en-US
+
+# Set this to the site's public address, e.g. https://example.com. Used for
+# the feed, sitemap and canonical links.
+url: ""
+baseurl: ""
+
+# Scriptor theme settings
+favicon: images/favicon.png
+accent_color: '#2d72d9'
+google_analytics: ""
+disqus: ""   # Your own Disqus shortname turns comments on.
+navigation:
+  - text: Home
+    url: /
+  - text: About
+    url: /about/
+  - text: Tags
+    url: /tags/
+footer:
+  content: "Theme by [JustGoodThemes](https://www.justgoodthemes.com)."
+  has_social: false   # Add your links to _data/social.json first.
+
+plugins:
+  - jekyll-paginate
+  - jekyll-sitemap
+paginate: 3
+paginate_path: '/page:num/'
+
+# The trailing slash gives every page its own folder, so /about/ and /tags/
+# resolve on Vercel.
+permalink: /:title/
+
+sass:
+  sass_dir: _sass
+  style: compressed
 
 # Keep repository files out of the published site.
 exclude:
   - readme
+  - LICENSE-scriptor.md
   - vercel.json
   - Gemfile
   - Gemfile.lock
