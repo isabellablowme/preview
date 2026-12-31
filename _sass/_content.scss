@@ -57,6 +57,21 @@
   font-weight: bold;
 }
 
+/* Author photo on the home and About pages */
+.author-photo {
+  border-radius: 50%;
+  float: left;
+  height: 100px;
+  margin: 5px 25px 10px 0;
+  width: 100px;
+
+  @media only screen and (max-width: 480px) {
+    display: block;
+    float: none;
+    margin: 0 0 1.25em;
+  }
+}
+
 /* Author profile */
 .author-box {
   border-top: 1px solid _palette(border);

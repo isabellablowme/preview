@@ -10,6 +10,7 @@ layout: default
       <h2 class="post-title">{{ site.data.author.name }}</h2>
     </header><!-- .post-header -->
     <div class="post-content">
+      {% include author_photo.html %}
       {{ site.data.author.bio | markdownify }}
       <p class="read-more"><a href="{{ '/about/' | relative_url }}" class="read-more-link">More about the author &rarr;</a></p>
     </div><!-- .post-content -->
