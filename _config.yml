@@ -1,3 +1,11 @@
 theme: jekyll-theme-minimal
 title: Isabella Blwo Book homepage
 description: Bookmark this to keep an eye on my project updates!
+
+# Keep repository files out of the published site.
+exclude:
+  - readme
+  - vercel.json
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
