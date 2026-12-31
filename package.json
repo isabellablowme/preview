@@ -1,0 +1,13 @@
+{
+  "name": "preview",
+  "private": true,
+  "packageManager": "npm@10.9.9",
+  "scripts": {
+    "build": "sh scripts/build-site.sh",
+    "check:links": "linkinator \"**/*.html\" --server-root _site --recurse --config linkinator.config.json"
+  },
+  "devDependencies": {
+    "linkinator": "^8.1.0",
+    "turbo": "^2.11.19"
+  }
+}
